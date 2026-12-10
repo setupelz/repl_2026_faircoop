@@ -1,5 +1,8 @@
 # 202_figure_2.R -------------------------------------------------------
 #
+# Reads Data/scenario_set_reporting.csv (through 000_setup.R).
+# Writes Manuscript/Figures/202_figure_2.png and fig2-data/*.csv (Figure 2).
+#
 # Figure 2: the physical transition across fair-share approaches (SSP2 2C, 800fm).
 # Global ambition is held fixed; the distribution of effort is what moves. Panels:
 #   a (p_emis)   Net + Gross CO2 % vs 2020, World / higher- / lower-responsibility

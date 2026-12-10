@@ -10,7 +10,9 @@ https://doi.org/10.1088/1748-9326/aea34d
 
 ## This archive
 
-Cite the archive by its GitHub release (v1.0.0) or via `CITATION.cff`.
+Cite the archive by its Zenodo concept DOI, https://doi.org/10.5281/zenodo.22686495,
+which resolves to the latest release, or via `CITATION.cff`. The version
+published with the paper is v1.0.0 (https://doi.org/10.5281/zenodo.22686496).
 
 ## MESSAGEix-GLOBIOM-GAINS Scenario Data
 
@@ -42,4 +44,10 @@ inside the model.
 
 - Code: MIT License
 - Processed data: CC-BY 4.0
-- Raw scenario data: contact the authors for licensing terms
+- Scenario data (the 32 reporting workbooks `Data/*.xlsx` and the assembled
+  dataset `Data/scenario_set_reporting.csv`): CC BY 4.0
+  (https://creativecommons.org/licenses/by/4.0/)
+- ScenarioMIP-CMIP7 extracts (`Data/scenariomip_cmip7_message_ssp2_low*.csv`):
+  ScenarioMIP Explorer licence, CC BY 4.0 adapted to exclude reproducing a
+  substantial portion of the database
+  (https://scenariomip.apps.ece.iiasa.ac.at/license); see `Data/README.md`

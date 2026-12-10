@@ -1,5 +1,8 @@
 # 000_setup.R -----------------------------------------------------------------
 #
+# Reads Data/scenario_set_reporting.csv. Defines save_figure() and save_fig_data(),
+# which the figure scripts call to write Manuscript/Figures/ (SI/ with si = TRUE).
+#
 # Shared setup for all figure and table scripts: packages, palettes, region
 # groups, helper functions, and the reporting-data load. Source this first.
 

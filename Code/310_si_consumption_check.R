@@ -1,5 +1,7 @@
 # 310_si_consumption_check.R ---------------------------------------------------
 #
+# Reads Data/scenario_set_reporting.csv (through 000_setup.R).
+#
 # Size of the excluded-emissions correction to Consumption (000_setup.R,
 # section 6) and a cross-check against GDP|MER, which carries no such term.
 # SSP2 2C (800fm), ECPC2015, all four cooperation variants. Writes

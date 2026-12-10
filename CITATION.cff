@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this archive, cite the paper below and the archive by its Zenodo DOI."
 title: "Replication archive: Equitable cooperation deepens the solution space for high ambition pathways"
 type: software
-version: 1.0.1
-date-released: 2026-09-10
+version: 1.0.23
+date-released: 2026-09-28
 license: MIT
 repository-code: https://github.com/setupelz/repl_2026_faircoop
 url: https://github.com/setupelz/repl_2026_faircoop/releases

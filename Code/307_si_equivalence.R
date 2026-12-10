@@ -1,5 +1,8 @@
 # 307_si_equivalence.R ---------------------------------------------------------
 #
+# Reads Data/scenario_set_reporting.csv (through 000_setup.R).
+# Writes Manuscript/Figures/SI/SI_Figure_7_Equivalence.png and SI/si7-data/*.csv (SI Figure 7).
+#
 # SI Figure 7: the physical equivalence of unlimited transfers and Source that
 # the main figures rely on (every main panel labels Source as "≈ FS unlimited
 # transfers", and fig 5c plots the two jointly). With unlimited transfers the

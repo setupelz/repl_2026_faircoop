@@ -1,0 +1,5 @@
+pandas
+openpyxl
+pyyaml
+nomenclature-iamc
+sqlalchemy<2.1

@@ -1,5 +1,8 @@
 # 301_si_allocations.R ---------------------------------------------------------
 #
+# Reads Data/scenario_set_reporting.csv and Data/fairshare_allocations.csv.
+# Writes Manuscript/Figures/SI/SI_Figure_1_Allocations.png and SI/si1-data/*.csv (SI Figure 1).
+#
 # SI Figure 1: regional fair-share allocations across the six approaches shown
 # in Figure 2 (ECPC and per-capita-cap, responsibility start 1990/2015/2025;
 # SSP2, 800fm).

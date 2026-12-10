@@ -1,5 +1,8 @@
 # 303_si_ssp_comparison.R ------------------------------------------------------
 #
+# Reads Data/scenario_set_reporting.csv (through 000_setup.R).
+# Writes Manuscript/Figures/SI/SI_Figure_3_SSP_Comparison.png and SI/si3-data/*.csv (SI Figure 3).
+#
 # SI Figure 3: SSP1 vs SSP2 results comparison. SSP2 is the central narrative in
 # the main text; the SSP comparison is a robustness point, so it lives in the SI.
 #

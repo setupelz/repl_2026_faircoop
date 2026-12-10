@@ -1,9 +1,10 @@
 {
-  "pulled": "2026-09-07T17:06:55+00:00",
-  "database": "IXSE_SSP_SUBMISSION",
+  "pulled": "2026-12-10T07:50:30+00:00",
+  "platform": "scenariomip-cmip7",
+  "source": "https://scenariomip.apps.ece.iiasa.ac.at/",
+  "licence": "https://scenariomip.apps.ece.iiasa.ac.at/license",
   "model": "MESSAGEix-GLOBIOM-GAINS 2.1-M-R12",
-  "scenario": "SSP2 - Low Emissions",
-  "version": 27,
+  "scenario": "Low - SSP2 (Marker)",
   "regions": [
     "AFR",
     "CHN",

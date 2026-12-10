@@ -1,5 +1,8 @@
 # 304_si_dr.R -----------------------------------------------------------------
 #
+# Reads Data/scenario_set_reporting.csv (through 000_setup.R).
+# Writes Manuscript/Figures/SI/SI_Figure_4_DR.png and SI/si4-data/*.csv (SI Figure 4).
+#
 # SI Figure 4, discount-rate sensitivity: the default 5% runs against the 1%
 # runs (model tag "_dr1p", variants "...-DR1").
 #

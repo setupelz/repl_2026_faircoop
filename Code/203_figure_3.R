@@ -1,5 +1,8 @@
 # 203_figure_3.R -----------------------------------------------------
 #
+# Reads Data/scenario_set_reporting.csv (through 000_setup.R).
+# Writes Manuscript/Figures/203_figure_3.png and fig3-data/*.csv (Figure 3).
+#
 # Figure 3: the financial / economic story across fair-share approaches (SSP2 2C,
 # 800fm), how burden and finance redistribute as the allocation principle and
 # responsibility start date change. Panels:

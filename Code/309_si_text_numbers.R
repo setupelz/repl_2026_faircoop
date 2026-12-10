@@ -1,5 +1,7 @@
 # 309_si_text_numbers.R ------------------------------------------------------
 #
+# Reads Data/scenario_set_reporting.csv (through 000_setup.R).
+#
 # Backs the in-text numbers that no main figure tabulates, for the SI Extended
 # results subsection "Numbers behind in-text claims". Every method copies the
 # main-figure conventions exactly (202_figure_2.R fig 2b, 203_figure_3.R fig 3a,

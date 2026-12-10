@@ -1,5 +1,8 @@
 # 302_si_ssp_drivers.R ---------------------------------------------------------
 #
+# Reads Data/scenario_set_reporting.csv (through 000_setup.R).
+# Writes Manuscript/Figures/SI/SI_Figure_2_SSP_Drivers.png and SI/si2-data/*.csv (SI Figure 2).
+#
 # SI Figure 2: exogenous socioeconomic drivers under SSP1 vs SSP2.
 # Rows = four drivers (GDP|PPP, GDP per capita, population, urban share);
 # columns = World (own scale) + six regions in paper order (higher-resp. first).

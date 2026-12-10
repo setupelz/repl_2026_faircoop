@@ -1,19 +1,24 @@
 """Pull the ScenarioMIP-CMIP7 Low marker run (MESSAGEix-GLOBIOM-GAINS 2.1-M-R12,
-"SSP2 - Low Emissions") at native R12 resolution from the IIASA Scenario
-Explorer, for the explorer's reference-run overlay.
+"Low - SSP2 (Marker)") at native R12 resolution from the public IIASA
+ScenarioMIP-CMIP7 release (ixmp4 platform `scenariomip-cmip7`,
+https://scenariomip.apps.ece.iiasa.ac.at/), for the explorer's reference-run
+overlay. No login or VPN needed.
 
 Writes Data/scenariomip_cmip7_message_ssp2_low_regional.csv: the variables
 the site cards use, World plus the 12 MESSAGE regions mapped to this archive's
-region codes, on the 2020 to 2100 grid, plus a small manifest with the run
-version. Values are the model's native reporting as served by the explorer
-(the World emissions in the non-regional file are the release's harmonised
-series; the two differ slightly).
+region codes, on the 2020 to 2100 grid, plus a small manifest. Values are the
+model's native reporting as served by the release (the World emissions in the
+non-regional file are the release's harmonised series; the two differ
+slightly). The extract is a small part of the release, shared under the
+ScenarioMIP Explorer licence (CC BY 4.0 adapted to exclude reproducing a
+substantial portion; https://scenariomip.apps.ece.iiasa.ac.at/license).
 
-Needs the IIASA VPN and an `ixmp4 login` token, and pyam 3.2 with ixmp4<0.15.
-Run it from an environment that has those, for example the EGR chapter's
-`tools_local/scenario-mip` venv:
+The first version of this file (7 Sept 2026) was pulled from the pre-release
+submission database (IXSE_SSP_SUBMISSION, run version 27, scenario
+"SSP2 - Low Emissions"); its values equal the public release's to machine
+precision (checked 10 Dec 2026).
 
-    uv run --project <egr>/tools_local/scenario-mip python Code/tools/pull_scenariomip_regional.py
+    uv run --no-project --python 3.12 --with pyam-iamc python Code/tools/pull_scenariomip_regional.py
 """
 from __future__ import annotations
 
@@ -29,9 +34,9 @@ ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "Data" / "scenariomip_cmip7_message_ssp2_low_regional.csv"
 MANIFEST = ROOT / "Data" / "scenariomip_cmip7_message_ssp2_low_regional.manifest.json"
 
-DB = "IXSE_SSP_SUBMISSION"
+DB = "scenariomip-cmip7"
 MODEL = "MESSAGEix-GLOBIOM-GAINS 2.1-M-R12"
-SCENARIO = "SSP2 - Low Emissions"
+SCENARIO = "Low - SSP2 (Marker)"
 REGION_PREFIX = "MESSAGEix-GLOBIOM-GAINS 2.1-R12|"
 REGIONS = {  # explorer native name -> this archive's code
     "North America": "NAM", "Western Europe": "WEU", "China": "CHN", "Eastern Europe": "EEU",
@@ -56,9 +61,8 @@ VARIABLES = [
 def main() -> None:
     warnings.filterwarnings("ignore")
     import pyam
-    conn = pyam.iiasa.Connection(DB)
     regions = ["World"] + [REGION_PREFIX + r for r in REGIONS]
-    df = conn.query(model=MODEL, scenario=SCENARIO, variable=VARIABLES, region=regions)
+    df = pyam.read_iiasa(DB, model=MODEL, scenario=SCENARIO, variable=VARIABLES, region=regions)
     if df.empty:
         sys.exit("query returned no rows")
     long = df.as_pandas() if hasattr(df, "as_pandas") else df.data
@@ -71,12 +75,11 @@ def main() -> None:
     OUT.parent.mkdir(parents=True, exist_ok=True)
     wide.to_csv(OUT, index=False)
     missing = sorted(set(VARIABLES) - set(wide["variable"]))
-    props = conn.properties().reset_index()
-    props = props[(props["model"] == MODEL) & (props["scenario"] == SCENARIO)]
     MANIFEST.write_text(json.dumps({
         "pulled": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "database": DB, "model": MODEL, "scenario": SCENARIO,
-        "version": (int(props["version"].iloc[0]) if "version" in props.columns and len(props) else None),
+        "platform": DB, "source": "https://scenariomip.apps.ece.iiasa.ac.at/",
+        "licence": "https://scenariomip.apps.ece.iiasa.ac.at/license",
+        "model": MODEL, "scenario": SCENARIO,
         "regions": sorted(wide["region"].unique().tolist()),
         "n_variables": int(wide["variable"].nunique()), "variables_missing": missing,
     }, indent=2))

@@ -1,5 +1,8 @@
 # 306_si_ppp_consumption.R -----------------------------------------------------
 #
+# Reads Data/scenario_set_reporting.csv (through 000_setup.R).
+# Writes Manuscript/Figures/SI/SI_Figure_6_PPP_Consumption.png and SI/si6-data/*.csv (SI Figure 6).
+#
 # SI Figure 6, sensitivity: the Fig 3a consumption-cost panel on MER vs PPP
 # basis. The main figure uses Consumption at market exchange rates, the native
 # basis of the MACRO consumption variable and of the financial transfers. PPP

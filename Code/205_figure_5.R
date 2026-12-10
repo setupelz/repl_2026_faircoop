@@ -1,5 +1,8 @@
 # 205_figure_5.R -----------------------------------------------------------
 #
+# Reads Data/scenario_set_reporting.csv (through 000_setup.R).
+# Writes Manuscript/Figures/205_figure_5.png and fig5-data/*.csv (Figure 5).
+#
 # Figure 5: comparative statics of the SAME fair-share principle (SSP2, ECPC2015,
 # lowest-f.) as the carbon budget tightens, 2 C (800fm) -> 1.5 C (500fm). Figs 2-4
 # fix the budget and sweep the fairness principle; this figure fixes the principle

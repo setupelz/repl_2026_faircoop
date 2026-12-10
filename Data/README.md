@@ -6,6 +6,8 @@ attached to the `v1.0.0` release of the repository
 (https://github.com/setupelz/repl_2026_faircoop/releases/tag/v1.0.0). Download
 the workbooks into this folder before running `make assemble`, or download
 `scenario_set_reporting.csv.gz` and `gunzip` it here to skip the assembly.
+The workbooks and the assembled CSV are licensed CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/).
 
 ## Reporting workbooks (`ES_*.xlsx`, `JUSTMIP_*.xlsx`)
 
@@ -43,8 +45,7 @@ World series of the ScenarioMIP-CMIP7 Low marker run (MESSAGEix-GLOBIOM-GAINS
 2.1-M-R12, "SSP2 - Low Emissions"), the variables the explorer overlays on
 its cards, on the 2020 to 2100 grid. Extracted from the IAM quantification
 v0.2 released on 2026-09-01 (Riahi, van Vuuren et al., Scenario data of the
-ScenarioMIP Pathways for CMIP7, doi:10.5281/zenodo.22296051; licence as stated
-there; overview paper Riahi, van Vuuren et al., in preparation; model
+ScenarioMIP Pathways for CMIP7, doi:10.5281/zenodo.22296051; licence below; overview paper Riahi, van Vuuren et al., in preparation; model
 documentation Fricko et al., forthcoming). Shown on the explorer for
 orientation only and marked with an asterisk there, since the explorer
 adjusts the series (2020 to 2025 filled from the source pathway, regional
@@ -53,12 +54,30 @@ record is the IIASA ScenarioMIP explorer,
 https://scenariomip.apps.ece.iiasa.ac.at/. Read by
 `../Code/tools/build_site_data.py`.
 
+This is the copy the published explorer used, retrieved on 7 September 2026
+from the v0.2 release, and no script regenerates it. Compared with the public
+release on 10 December 2026, 23 of its 29 variables are identical. The three
+emission totals differ because this file holds the harmonised series. Final
+Energy differs by up to 2.5%, Primary Energy|Oil by up to 0.25% and Primary
+Energy by under 0.002%, most likely from a revision of the release after
+retrieval.
+
 ## `scenariomip_cmip7_message_ssp2_low_regional.csv`
 
 The same run at native R12 resolution: the explorer variables for World and
 the 12 MESSAGE regions, mapped to this archive's region codes, on the 2020 to
-2100 grid, as served by the IIASA Scenario Explorer (`IXSE_SSP_SUBMISSION`, run
-version in the `.manifest.json` beside it). Pulled by
-`../Code/tools/pull_scenariomip_regional.py` (needs the IIASA VPN and an
-`ixmp4 login` token). Native model reporting, so its World emissions differ
-slightly from the harmonised series in the file above.
+2100 grid, from the public ScenarioMIP-CMIP7 release (ixmp4 platform
+`scenariomip-cmip7`, scenario `Low - SSP2 (Marker)`; pull date in the
+`.manifest.json` beside it). Pulled by
+`../Code/tools/pull_scenariomip_regional.py`, which needs no login. Native
+model reporting, so its World emissions differ slightly from the harmonised
+series in the file above. The first copy (Sept 2026) came from the
+pre-release submission database (`IXSE_SSP_SUBMISSION`, run version 27); its
+values equal the public release's to machine precision.
+
+## Licence of the two ScenarioMIP extracts
+
+Both files are small parts of the ScenarioMIP-CMIP7 release, shared under the
+ScenarioMIP Explorer licence (CC BY 4.0, adapted to exclude reproducing a
+substantial portion of the database; https://scenariomip.apps.ece.iiasa.ac.at/license).
+Cite the release as above.

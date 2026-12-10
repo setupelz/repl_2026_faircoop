@@ -1,5 +1,8 @@
 # 305_si_regional_consumption.R -----------------------------------------------
 #
+# Reads Data/scenario_set_reporting.csv (through 000_setup.R).
+# Writes Manuscript/Figures/SI/SI_Figure_5_Regional_Consumption.png and SI/si5-data/*.csv (SI Figure 5).
+#
 # SI Figure 5: per-region consumption outcomes across the seven fair-share
 # approaches (SSP2 2C, 800fm), the regional resolution of main Fig 3a (which
 # aggregates to the two responsibility blocs): for every region, the cumulative

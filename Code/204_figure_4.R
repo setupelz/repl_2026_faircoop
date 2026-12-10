@@ -1,5 +1,8 @@
 # 204_figure_4.R --------------------------------------------------------------
 #
+# Reads Data/scenario_set_reporting.csv (through 000_setup.R).
+# Writes Manuscript/Figures/204_figure_4.png and fig4-data/*.csv (Figure 4).
+#
 # Figure 4: restricting interregional cooperation to CDR (ECPC2015, lowest-f.).
 #   a (p_wf)   ALL -> CDR slopes of cumulative Δ from Source / FS unlim. transfers
 #              for Net CO2, Gross CO2, BECCS, DACCS, by World|Higher|Lower.

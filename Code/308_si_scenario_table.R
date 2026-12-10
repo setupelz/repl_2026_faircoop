@@ -1,5 +1,8 @@
 # 308_si_scenario_table.R ----------------------------------------------------
 #
+# Reads Data/scenario_set_reporting.csv (through 000_setup.R).
+# Writes Manuscript/Tables/SI_Table_1_Scenarios.csv (SI Table 1).
+#
 # SI Table 1: inventory of every scenario behind the paper. Every column is
 # derived from the scenario_set / model / variant strings in
 # scenario_sets_raw, not hand-maintained.
